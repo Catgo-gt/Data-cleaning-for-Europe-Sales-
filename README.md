@@ -4,9 +4,10 @@
 This repository contains the raw and cleaned versions of a European regional sales dataset covering **1,330 order transactions** across **48 European countries** from **January 1, 2010 to July 23, 2017**. The dataset has been validated, standardized, and enriched with calculated revenue, fulfillment lead time, and readable order priority labels for business intelligence and sales performance analysis.
 
 ## Repository Files
-* `data-raw_2.xlsx` — Original raw dataset (`1,330` rows, `10` columns; sheet: `Europe Sales Records-selected-c`).
-* `data-cleaned_2.xlsx` — Processed and enriched dataset (`1,330` rows, `13` columns; sheet: `Cleaned Data`).
-*  `clean_europe_sales.m` — Power Query M script used to clean and enrich the raw dataset.
+- [data-raw_2.xlsx](data-raw_2.xlsx) — Raw European regional sales dataset (1,330 order transactions across 48 European countries, Jan 1, 2010 – Jul 23, 2017)
+- [data-cleaned_2.xlsx](data-cleaned_2.xlsx) — Cleaned and standardized sales dataset with calculated revenue, fulfillment lead time, and order priority labels
+- [clean_europe_sales.m](clean_europe_sales.m) — Power Query M script containing the data-cleaning and transformation steps
+- `README.md` — Project overview and documentation
 
 ## Data Cleaning & Transformation Summary
 1. **Data Quality & Integrity Verification:**
